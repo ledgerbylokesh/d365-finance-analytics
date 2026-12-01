@@ -1,0 +1,5 @@
+[
+ {"company":"FIC-A","vendor":"V-DEMO-1","id":"OPEN-1","currency":"USD","posted":"2026-09-01","due":"2026-10-10","outstanding":"12.25"},
+ {"company":"FIC-A","vendor":"V-DEMO-1","id":"OPEN-2","currency":"USD","posted":"2026-09-01","due":"2026-10-10","outstanding":"-2.05"},
+ {"company":"FIC-A","vendor":"V-DEMO-1","id":"OPEN-3","currency":"EUR","posted":"2026-09-01","due":"2026-09-01","outstanding":"5.00"}
+]

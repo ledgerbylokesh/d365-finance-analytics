@@ -1,0 +1,53 @@
+{
+  "VoucherFacts": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "LineKey": "FIC-A|JV-1|1",
+          "Company": "FIC-A",
+          "Voucher": "JV-1",
+          "DebitDecimal": "135.00"
+        }
+      }
+    ]
+  },
+  "ChartOfAccounts": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "AccountKey": "A600",
+          "Name": "Sample office expense",
+          "Class": "Expense"
+        }
+      }
+    ]
+  },
+  "VendorAgeing": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "OpenItemKey": "FIC-A|V-DEMO-1|OPEN-1",
+          "Vendor": "V-DEMO-1",
+          "Due": "2026-10-10",
+          "OutstandingDecimal": "12.25"
+        }
+      }
+    ]
+  },
+  "BalanceSnapshots": {
+    "value": [
+      {
+        "id": "1",
+        "fields": {
+          "SnapshotKey": "FIC-A|USD|2026-09-30|A600",
+          "PeriodEnd": "2026-09-30",
+          "RefreshDate": "2026-10-01",
+          "ClosingDecimal": "135.00"
+        }
+      }
+    ]
+  }
+}

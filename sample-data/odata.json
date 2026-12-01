@@ -1,0 +1,5 @@
+{"@odata.context":"https://finance.example.invalid/data/$metadata#DemoJournalAnalysis","value":[
+ {"company":"FIC-A","voucher":"JV-1","line":"1","account":"A600","currency":"USD","debit":"135","credit":"0","posted":"2026-09-30"},
+ {"company":"FIC-A","voucher":"JV-1","line":"2","account":"L100","currency":"USD","debit":"0","credit":"135","posted":"2026-09-30"},
+ {"company":"FIC-B","voucher":"JV-1","line":"1","account":"A600","currency":"EUR","debit":"8.18","credit":"0","posted":"2026-09-30"}
+]}

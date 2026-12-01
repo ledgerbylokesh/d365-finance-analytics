@@ -1,0 +1,6 @@
+[
+ {"company":"FIC-A","account":"A600","currency":"USD","periodEnd":"2026-09-30","refreshed":"2026-10-01","opening":"0","debit":"135","credit":"0","closing":"135"},
+ {"company":"FIC-A","account":"L100","currency":"USD","periodEnd":"2026-09-30","refreshed":"2026-10-01","opening":"0","debit":"0","credit":"135","closing":"-135"},
+ {"company":"FIC-B","account":"A600","currency":"EUR","periodEnd":"2026-09-30","refreshed":"2026-09-29","opening":"0","debit":"85","credit":"0","closing":"85"},
+ {"company":"FIC-B","account":"L100","currency":"EUR","periodEnd":"2026-09-30","refreshed":"2026-09-29","opening":"0","debit":"0","credit":"85","closing":"-85"}
+]

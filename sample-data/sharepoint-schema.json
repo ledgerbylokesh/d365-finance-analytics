@@ -1,0 +1,60 @@
+{
+  "VoucherFacts": {
+    "key": "LineKey",
+    "select": [
+      "LineKey",
+      "Company",
+      "Voucher",
+      "DebitDecimal"
+    ],
+    "fields": {
+      "LineKey": "string",
+      "Company": "string",
+      "Voucher": "string",
+      "DebitDecimal": "string"
+    }
+  },
+  "ChartOfAccounts": {
+    "key": "AccountKey",
+    "select": [
+      "AccountKey",
+      "Name",
+      "Class"
+    ],
+    "fields": {
+      "AccountKey": "string",
+      "Name": "string",
+      "Class": "string"
+    }
+  },
+  "VendorAgeing": {
+    "key": "OpenItemKey",
+    "select": [
+      "OpenItemKey",
+      "Vendor",
+      "Due",
+      "OutstandingDecimal"
+    ],
+    "fields": {
+      "OpenItemKey": "string",
+      "Vendor": "string",
+      "Due": "string",
+      "OutstandingDecimal": "string"
+    }
+  },
+  "BalanceSnapshots": {
+    "key": "SnapshotKey",
+    "select": [
+      "SnapshotKey",
+      "PeriodEnd",
+      "RefreshDate",
+      "ClosingDecimal"
+    ],
+    "fields": {
+      "SnapshotKey": "string",
+      "PeriodEnd": "string",
+      "RefreshDate": "string",
+      "ClosingDecimal": "string"
+    }
+  }
+}
